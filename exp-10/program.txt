@@ -1,0 +1,24 @@
+int sum() {
+    add(5, 10);
+}
+
+int add(int x, int y) {
+    int *p = malloc(10 * sizeof(int));
+    int *q = malloc(20 * sizeof(int));
+    free(p);
+    free(q);
+    return x + y;
+}
+
+int sub(int a, int b) {
+    int *r = calloc(30, sizeof(int));
+    int *s = calloc(15, sizeof(int));
+    free(r);
+    free(s);
+    return a - b;
+}
+
+int main() {
+    sum(); 
+    sub(30, 15);
+}
